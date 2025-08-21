@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">Focus Timer</div>
+      <div id="modeBadge" class="badge">Work</div>
+    </div>
+
+    <div class="progress-wrap">
+      <svg class="progress" viewBox="0 0 120 120">
+        <circle class="track" cx="60" cy="60" r="54" />
+        <circle class="indicator" cx="60" cy="60" r="54" />
+        <text id="timeText" x="60" y="66" text-anchor="middle" class="time">25:00</text>
+      </svg>
+    </div>
+
+    <div class="controls">
+      <button id="startPauseBtn" class="btn primary">Start</button>
+      <button id="resetBtn" class="btn subtle">Reset</button>
+    </div>
+
+    <div class="footer">
+      <span id="hint">Auto-loops Work ↔ Break • Notifications on session end</span>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
